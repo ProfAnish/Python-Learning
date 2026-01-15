@@ -1,0 +1,5 @@
+print("Welcome to BMI Calculator")
+height = float(input("What's your height(in Meter): \n"))
+weight = float(input("What's your weight(in KG): \n"))
+BMI = weight / (height * height)
+print("Your BMI is:", BMI)
